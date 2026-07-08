@@ -40,8 +40,8 @@
   --gold: #C8A06A;
   --gold-light: #E8D5B0;
   --white: #FDFAF7;
-  --text-muted: #7A6E68;
-  --text-light: #A89F99;
+  --text-muted: #4A4240;
+  --text-light: #6A6260;
   --border: rgba(184,154,135,0.2);
   --border-md: rgba(184,154,135,0.35);
   --radius: 2px;
@@ -1041,7 +1041,7 @@ footer { background: var(--text); color: var(--creme); }
       <li><a href="#angebote" data-i18n="nav_angebote">Angebote</a></li>
       <li><a href="#shop">Shop</a></li>
       <li><a href="#kontakt" data-i18n="nav_kontakt">Kontakt</a></li>
-      <li><a href="#kontakt" class="nav-cta-link" data-i18n="nav_cta">Erstgespräch</a></li>
+      <li><a href="#buchen" class="nav-cta-link" data-i18n="nav_cta">Erstgespräch</a></li>
       <li><button onclick="switchLang()" id="lang-btn" style="background:none;border:none;font-family:'Inter',sans-serif;font-size:0.75rem;letter-spacing:0.1em;cursor:pointer;color:var(--text-muted);padding:0.25rem 0.5rem;transition:color 0.3s;">EN</button></li>
     </ul>
     <div class="nav-burger" onclick="toggleMenu()" aria-label="Menü öffnen">
@@ -1069,7 +1069,7 @@ footer { background: var(--text); color: var(--creme); }
     <h1 data-i18n="hero_h1">Mit <em>Freude</em><br>leben.</h1>
     <p class="hero-sub" data-i18n="hero_sub">Individuelle Ernährungsberatung für Menschen, die mehr Energie, Leichtigkeit und Wohlbefinden in ihr Leben bringen möchten — ganz ohne Verbote.</p>
     <div class="hero-btns">
-      <a href="#kontakt" class="btn-primary" data-i18n="hero_btn1">Erstgespräch anfragen</a>
+      <a href="#buchen" class="btn-primary" data-i18n="hero_btn1">Erstgespräch anfragen</a>
       <a href="#about" class="btn-secondary" data-i18n="hero_btn2">Mehr erfahren</a>
     </div>
     <div style="display:flex; align-items:center; gap:1.5rem; margin-top:2.5rem;">
@@ -1154,7 +1154,7 @@ footer { background: var(--text); color: var(--creme); }
           <div class="credential-item"><span class="credential-dash"></span><span data-i18n="cred5">Vorstandsmitglied SSAAMP (Schweiz. Ges. für Anti-Aging-Medizin &amp; Prävention)</span></div>
         </div>
         <div style="margin-top:2.5rem;">
-          <a href="#kontakt" class="btn-primary" data-i18n="hero_btn1">Erstgespräch anfragen</a>
+          <a href="#buchen" class="btn-primary" data-i18n="hero_btn1">Erstgespräch anfragen</a>
         </div>
       </div>
     </div>
@@ -1325,8 +1325,6 @@ footer { background: var(--text); color: var(--creme); }
       </div>
     </div>
     <div class="reveal" style="text-align:center; margin-top:2.5rem; padding-top:2.5rem; border-top:1px solid var(--border);">
-      <p style="font-size:0.78rem; letter-spacing:0.14em; text-transform:uppercase; color:var(--text-light); margin-bottom:0.5rem;" data-i18n="price_label">Stundensatz</p>
-      <p style="font-family:'Outfit',sans-serif; font-size:2rem; font-weight:500; color:var(--text);">CHF 135.–<span style="font-size:1rem; font-weight:400; color:var(--text-muted);"> / Stunde</span></p>
     </div>
     <div class="reveal" style="text-align:center; margin-top:2.5rem; padding-top:2rem; border-top:1px solid var(--border);">
       <p style="font-size:0.72rem; letter-spacing:0.14em; text-transform:uppercase; color:var(--text-light); margin-bottom:0.5rem;"><span data-i18n="emr_label">Anerkannt & zertifiziert</span></p>
@@ -1575,73 +1573,27 @@ function showCal(id) {
               <option value="Allgemeine Anfrage" data-i18n="opt_allgemein">Allgemeine Anfrage</option>
             </select>
           </div>
-          <div id="location-section">
-            <div class="form-group">
-              <label for="standort" data-i18n="form_standort">Wunschstandort</label>
-              <select id="standort" name="Standort">
-                <option value="" data-i18n="opt_standort">Standort auswählen</option>
-                <option value="Thalwil" data-i18n="opt_thalwil">Thalwil – Zürcherstrasse 59 (Mi, Fr, Sa)</option>
-                <option value="Luzern" data-i18n="opt_luzern">Luzern – Gerliswilstrasse 54 (Do)</option>
-                <option value="Online" data-i18n="opt_online">Online (nur auf Anfrage)</option>
-              </select>
-            </div>
-            <div class="form-row">
-              <div class="form-group">
-                <label for="termintag" data-i18n="form_termintag">Wunschtermin – Tag</label>
-                <select id="termintag" name="Wunschtermin Tag">
-                  <option value="" data-i18n="opt_tag">Tag auswählen</option>
-                  <option value="Mittwoch (Thalwil)" data-i18n="opt_mi">Mittwoch (Thalwil)</option>
-                  <option value="Donnerstag (Luzern)" data-i18n="opt_do">Donnerstag (Luzern)</option>
-                  <option value="Freitag (Thalwil)" data-i18n="opt_fr">Freitag (Thalwil)</option>
-                  <option value="Samstag (Thalwil)" data-i18n="opt_sa">Samstag (Thalwil)</option>
-                </select>
-              </div>
-              <div class="form-group">
-                <label for="terminzeit" data-i18n="form_terminzeit">Wunschtermin – Uhrzeit</label>
-                <select id="terminzeit" name="Wunschtermin Uhrzeit">
-                  <option value="" data-i18n="opt_uhrzeit">Uhrzeit auswählen</option>
-                  <option value="08:00">08:00</option>
-                  <option value="09:00">09:00</option>
-                  <option value="10:00">10:00</option>
-                  <option value="11:00">11:00</option>
-                  <option value="12:00">12:00</option>
-                  <option value="13:00">13:00</option>
-                  <option value="14:00">14:00</option>
-                  <option value="15:00">15:00</option>
-                  <option value="16:00">16:00</option>
-                  <option value="17:00">17:00</option>
-                  <option value="18:00">18:00</option>
-                </select>
-              </div>
-            </div>
-            <p style="font-size:0.78rem; color:var(--text-light); margin-top:0.75rem; margin-bottom:0; font-weight:300;"><span data-i18n="contact_address">Mittwoch, Freitag &amp; Samstag bin ich in Thalwil, Donnerstag in Luzern (Silence &amp; Relax, Gerliswilstrasse 54). Online-Beratungen sind nur auf Anfrage möglich. Ich melde mich zur Bestätigung bei Dir.</span></p>
-          </div>
           <div class="form-group">
-            <label for="nachricht" data-i18n="form_nachricht">Deine Nachricht</label>
-            <textarea id="nachricht" name="Nachricht" placeholder="Ich interessiere mich für..." required></textarea>
+            <label for="nachricht" data-i18n="form_nachricht">Deine Frage oder Terminwunsch</label>
+            <textarea id="nachricht" name="Nachricht" placeholder="Was möchtest Du fragen oder anfragen? z.B. allgemeine Fragen, Terminwunsch..." required></textarea>
           </div>
           <div class="form-checkbox">
             <input type="checkbox" id="dsgvo" required>
-            <label for="dsgvo">Ich stimme der Verarbeitung meiner Daten gemäss der <button type="button" onclick="openModal('datenschutz')" style="background:none; border:none; padding:0; color:var(--brown); text-decoration:underline; cursor:pointer; font:inherit;">Datenschutzerklärung</button> zu und bin mit der Kontaktaufnahme einverstanden.</label>
+            <label for="dsgvo" data-i18n="form_dsgvo">Ich stimme der Verarbeitung meiner Daten gemäss der <button type="button" onclick="openModal('datenschutz')" style="background:none; border:none; padding:0; color:var(--brown); text-decoration:underline; cursor:pointer; font:inherit;"><span data-i18n="form_dsgvo_link">Datenschutzerklärung</span></button> zu.</label>
           </div>
-          <button type="submit" class="btn-primary" data-i18n="form_submit">Anfrage senden</button>
+          <button type="submit" class="btn-primary" style="align-self:flex-start;" data-i18n="form_submit">Anfrage senden</button>
         </form>
         <div id="form-success-message" class="form-success-message" style="display:none;">
           <div class="form-success-icon">
-            <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
-              <circle cx="20" cy="20" r="19" stroke="var(--sage)" stroke-width="1.5" fill="none"/>
-              <path d="M12 20.5 L17 25.5 L28 14" stroke="var(--sage)" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-            </svg>
+            <svg width="48" height="48" viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="23" stroke="var(--gold)" stroke-width="1"/><path d="M14 24l7 7 13-14" stroke="var(--gold)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
           </div>
-          <h3 style="font-family:'Outfit',sans-serif; font-size:1.3rem; font-weight:600; color:var(--text); margin:1.25rem 0 0.5rem;" data-i18n="form_thanks">Vielen Dank für Deine Nachricht!</h3>
-          <p style="font-size:0.92rem; color:var(--text-muted); line-height:1.7; font-weight:300; max-width:420px; margin:0 auto;" data-i18n="form_thanks_p">Ich habe Deine Anfrage erhalten und melde mich in der Regel innerhalb von 24 Stunden bei Dir zurück.</p>
+          <p style="font-family:'Outfit',sans-serif; font-size:1.2rem; font-weight:500; color:var(--text); margin:1.25rem 0 0.5rem;" data-i18n="form_success_title">Vielen Dank!</p>
+          <p style="font-size:0.88rem; color:var(--text-muted); font-weight:300;" data-i18n="form_success_msg">Deine Nachricht wurde erfolgreich übermittelt. Ich melde mich bald bei Dir.</p>
         </div>
         <div id="form-error-message" class="form-error-message" style="display:none;">
-          <p style="font-size:0.9rem; color:#A14C3D; font-weight:300; margin:0;">Leider ist beim Versenden etwas schiefgelaufen. Bitte versuche es erneut oder schreibe mir direkt an <a href="mailto:praxis@zenkochen.net" style="color:#A14C3D; text-decoration:underline;">praxis@zenkochen.net</a>.</p>
+          <p style="font-size:0.88rem; color:#A14C3D; font-weight:400;" data-i18n="form_error">Es ist ein Fehler aufgetreten. Bitte versuche es erneut oder schreibe direkt an <a href="mailto:praxis@zenkochen.net" style="color:#A14C3D;">praxis@zenkochen.net</a>.</p>
         </div>
-      </div>
-    </div>
-  </div>
+
 </section>
 
 <!-- AGB -->
@@ -1859,8 +1811,7 @@ function showCal(id) {
 
 <script>
 function handleAnliegen(val) {
-  const loc = document.getElementById('location-section');
-  loc.style.display = val ? 'block' : 'none';
+  // location-section removed — Calendly handles booking
 }
 
 // MODAL
@@ -1920,7 +1871,7 @@ function toggleMenu() {
   const isOpen = links.classList.contains('mobile-open');
   if (isOpen) {
     links.classList.remove('mobile-open');
-    links.style.display = 'none';
+    links.style.cssText = '';
   } else {
     links.classList.add('mobile-open');
     links.style.cssText = 'display:flex; flex-direction:column; position:fixed; top:' + navH + 'px; left:0; right:0; background:rgba(247,243,238,0.98); backdrop-filter:blur(16px); padding:2rem 1.75rem; gap:1.5rem; border-bottom:1px solid rgba(184,154,135,0.25); z-index:199;';
@@ -1930,7 +1881,7 @@ document.querySelectorAll('.nav-links a').forEach(function(a) {
   a.addEventListener('click', function() {
     var links = document.querySelector('.nav-links');
     links.classList.remove('mobile-open');
-    links.style.display = 'none';
+    links.style.cssText = '';
   });
 });
 
@@ -2044,7 +1995,7 @@ var T = {
     form_standort: 'Wunschstandort',
     form_termintag: 'Wunschtermin – Tag',
     form_terminzeit: 'Wunschtermin – Uhrzeit',
-    form_nachricht: 'Deine Nachricht',
+    form_nachricht: 'Deine Frage oder Terminwunsch',
     form_submit: 'Anfrage senden',
     legal_eyebrow: 'Rechtliches',
     cookie_text: 'Diese Website verwendet Cookies, um Dir das beste Erlebnis zu bieten.',
@@ -2241,7 +2192,7 @@ var T = {
     form_standort: 'Preferred location',
     form_termintag: 'Preferred date',
     form_terminzeit: 'Preferred time',
-    form_nachricht: 'Your message',
+    form_nachricht: 'Your question or appointment request',
     form_submit: 'Send enquiry',
     legal_eyebrow: 'Legal',
     cookie_text: 'This website uses cookies to give you the best experience.',
@@ -2403,5 +2354,15 @@ document.addEventListener('DOMContentLoaded', function() {
   if (LANG !== 'de') applyLang(LANG);
 });
 </script>
+
+window.addEventListener('resize', function() {
+  if (window.innerWidth > 768) {
+    var links = document.querySelector('.nav-links');
+    if (links) {
+      links.classList.remove('mobile-open');
+      links.style.cssText = '';
+    }
+  }
+});
 </body>
 </html>
