@@ -1,6 +1,22 @@
 <!DOCTYPE html>
 <html lang="de">
 <head>
+<!-- SECURITY HEADERS -->
+<meta http-equiv="Content-Security-Policy" content="
+  default-src 'self';
+  script-src 'self' 'unsafe-inline' https://assets.calendly.com;
+  style-src 'self' 'unsafe-inline' https://fonts.googleapis.com;
+  font-src https://fonts.gstatic.com;
+  img-src 'self' data: https:;
+  connect-src https://formspree.io https://calendly.com;
+  frame-src https://calendly.com;
+  object-src 'none';
+  base-uri 'self';
+  form-action https://formspree.io;
+  upgrade-insecure-requests;
+">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="Permissions-Policy" content="camera=(), microphone=(), geolocation=(), payment=(), usb=(), interest-cohort=()">
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>ZEN Kochen – Ernährungsberatung | Gesund essen. Wohlfühlen. Mit Freude leben.</title>
@@ -1380,7 +1396,44 @@ footer { background: var(--text); color: var(--creme); }
   </div>
 </section>
 
-<!-- TESTIMONIALS — coming soon, hier echte Erfahrungen einfügen -->
+<!-- TESTIMONIALS -->
+<section class="testimonials-section" id="erfahrungen">
+  <div class="section-inner">
+    <div class="reveal centered">
+      <div class="section-eyebrow">
+        <span class="section-eyebrow-line"></span>
+        <span class="section-eyebrow-text">Erfahrungen</span>
+        <span class="section-eyebrow-line"></span>
+      </div>
+      <h2 class="section-title" style="margin-bottom:0.75rem;">Was Klientinnen sagen</h2>
+      <p style="font-size:0.92rem; color:var(--text-light); max-width:520px; margin:0 auto;">Echte Erfahrungen, echte Veränderungen.</p>
+    </div>
+    <div class="testimonials-grid" style="grid-template-columns: 1fr;">
+      <!-- Claudia -->
+      <div class="testimonial-card reveal" style="max-width:780px; margin:0 auto;">
+        <span class="quote-mark">"</span>
+        <div class="testimonial-stars" style="margin-bottom:1rem; font-size:1rem; letter-spacing:0.1em;">★★★★★</div>
+        <p class="testimonial-text" style="font-style:italic; font-size:1rem; line-height:1.85;">
+          Sehr persönlich, verständlich und alltagstauglich. Ich kam mit Themen wie Verdauung, Blähbauch, Gewicht und Unverträglichkeiten zu Sonja. Ihre Beratung war sehr verständlich, persönlich und die Rezepte vielseitig und alltagstauglich. Besonders wertvoll waren für mich die tollen Rezepte und die persönlichen Ernährungstipps.
+        </p>
+        <p class="testimonial-text" style="font-size:0.95rem; line-height:1.8;">
+          Seit der Beratung hat sich nicht nur mein Gewicht verändert – ich kann meinen Körper heute besser akzeptieren und habe mehr Toleranz für mich selbst entwickelt. Sonja geht mit viel Engagement und Leidenschaft auf die persönliche Situation ein. Mit viel Wissen und Empathie ist sie jederzeit zur Stelle.
+        </p>
+        <p class="testimonial-text" style="font-size:0.92rem; color:var(--text-light); line-height:1.75;">
+          Ich empfehle ihre Beratung allen, die ihre Ernährung verbessern, abnehmen, einen ganzheitlichen Ansatz suchen und Stress reduzieren möchten.
+        </p>
+        <div class="testimonial-author">
+          <div class="author-initial" style="background:var(--sand); border-radius:50%; width:44px; height:44px; display:flex; align-items:center; justify-content:center; font-size:1rem; font-weight:500; color:var(--brown); flex-shrink:0;">C</div>
+          <div>
+            <div style="font-size:0.88rem; font-weight:600; color:var(--text); letter-spacing:0.03em;">Claudia</div>
+            <div style="font-size:0.78rem; color:var(--text-light); margin-top:0.1rem;">69 Jahre · Klientin</div>
+          </div>
+          <div style="margin-left:auto; font-size:1.1rem; color:var(--gold);">★★★★★</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
 
 <!-- FAQ -->
 <section class="faq-section" id="faq">
@@ -1537,7 +1590,7 @@ function showCal(id) {
         </div>
       </div>
       <div class="reveal-right">
-        <form class="contact-form" id="zenkochen-contact-form" action="https://formspree.io/f/xbdvgodd" method="POST">
+        <form class="contact-form" id="zenkochen-contact-form" action="https://formspree.io/f/mykqewgo" method="POST">
           <input type="hidden" name="_subject" value="Neue Anfrage über zenkochen.ch">
 <input type="text" name="_gotcha" style="display:none">
           <div class="form-row">
